@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Unified Resonance AGI Dashboard v1.8",
+  "description": "A high-fidelity interface for the post-transformer AGI paradigm, featuring quaternion visualizations, cymatic resonance mapping, and Gnosis-driven recursive logic engines.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
